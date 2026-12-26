@@ -1,5 +1,4 @@
-//your code here!
-const list = document.querySelector("ul");
+const list = document.getElementById("infi-list");
 
 let count = 0;
 
@@ -17,11 +16,11 @@ function addItems(number) {
 // Add 10 items initially
 addItems(10);
 
-// Add 2 items when scrolling reaches the bottom
-window.addEventListener("scroll", function () {
+// Add 2 items when scrolling to the bottom
+list.addEventListener("scroll", function () {
     if (
-        window.innerHeight + window.scrollY >=
-        document.documentElement.scrollHeight - 5
+        list.scrollTop + list.clientHeight >=
+        list.scrollHeight - 5
     ) {
         addItems(2);
     }
